@@ -8,5 +8,5 @@
     "test:db": "bash scripts/test-db.sh",
     "test:e2e": "bash scripts/test-e2e.sh"
   },
-  "devDependencies": { "typescript": "5.9.3" }
+  "devDependencies": { "typescript": "7.0.2" }
 }
