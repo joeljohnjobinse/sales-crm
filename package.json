@@ -1,0 +1,12 @@
+{
+  "name": "sales-crm",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "typecheck": "tsc -p packages/validation && tsc -p apps/api",
+    "dev:api": "npm run dev -w @sales-crm/api",
+    "test:db": "bash scripts/test-db.sh",
+    "test:e2e": "bash scripts/test-e2e.sh"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}
