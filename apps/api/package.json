@@ -6,7 +6,7 @@
   "scripts": { "dev": "tsx watch --env-file=../../.env src/main.ts" },
   "dependencies": {
     "@nestjs/common": "12.6.3",
-    "@nestjs/core": "12.6.3",
+    "@nestjs/core": "12.7.0",
     "@nestjs/platform-express": "12.6.3",
     "@sales-crm/validation": "0.1.0",
     "@supabase/supabase-js": "2.120.0",
